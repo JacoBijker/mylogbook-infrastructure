@@ -34,6 +34,12 @@ services:
       - GooglePlayOptions__PubSubAudience=${GooglePlayOptions__PubSubAudience:-}
       - GooglePlayOptions__PubSubServiceAccountEmail=${GooglePlayOptions__PubSubServiceAccountEmail:-}
       - PlayBilling__AccountIdSalt=${PlayBilling__AccountIdSalt:-}
+      - GoogleAdsOptions__Enabled=${GoogleAdsOptions__Enabled:-false}
+      - GoogleAdsOptions__DeveloperToken=${GoogleAdsOptions__DeveloperToken:-}
+      - GoogleAdsOptions__ClientId=${GoogleAdsOptions__ClientId:-}
+      - GoogleAdsOptions__ClientSecret=${GoogleAdsOptions__ClientSecret:-}
+      - GoogleAdsOptions__RefreshToken=${GoogleAdsOptions__RefreshToken:-}
+      - GoogleAdsOptions__LoginCustomerId=${GoogleAdsOptions__LoginCustomerId:-}
     volumes:
       - mylogbook-blobs-qa:/app/storage/blobs
     networks:
